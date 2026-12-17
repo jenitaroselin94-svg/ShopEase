@@ -37,11 +37,4 @@ To develop an online shopping platform with essential e-commerce functionalities
 - Wishlist Feature
 - Admin Dashboard
 
-## Developer
 
-**Jenita Roselin S**  
-B.Sc Computer Science with Artificial Intelligence
-
----
-
-This project is developed as part of a student development track.
